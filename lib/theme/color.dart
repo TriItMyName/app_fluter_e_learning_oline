@@ -16,6 +16,7 @@ class AppColor {
   static const textColor = Color(0xFF333333);
   static const glassTextColor = Colors.white;
   static const labelColor = Color(0xFF8A8989);
+  static const BgloginColor = Color(0xFFEFEFEF);
   static const glassLabelColor = Colors.white;
   static const actionColor = Color(0xFFe54140);
 
